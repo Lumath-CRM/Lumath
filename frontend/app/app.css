@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  /* Warm Earthy Palette */
+  --color-warm-dark: #1a1614; 
+  --color-warm-surface: #241f1c;
+  --color-warm-accent: #e5d5c5;
+  --color-warm-text: #f5f2f0;
+}
+
+/* Base styles that react to your system dark mode automatically */
+@media (prefers-color-scheme: dark) {
+  html, body {
+    /* We use the variable we defined in the @theme block */
+    background-color: #1a1614; 
+    color: #f5f2f0;
+    color-scheme: light;
+  }
+}
+
+html, body {
+  @apply transition-colors duration-300 font-sans;
+}

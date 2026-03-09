@@ -1,0 +1,14 @@
+
+.env
+.env.local
+.env.development.local
+
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+
+
+.data/ # If you persist Postgres data locally
